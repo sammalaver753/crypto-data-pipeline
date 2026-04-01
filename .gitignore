@@ -1,0 +1,13 @@
+# Bases de datos locales
+*.db
+*.parquet
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# dbt (archivos temporales y logs)
+transformaciones/target/
+transformaciones/dbt_packages/
+transformaciones/logs/

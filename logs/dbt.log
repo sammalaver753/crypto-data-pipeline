@@ -1,0 +1,28 @@
+[0m11:11:28.957185 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E941C70980>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E942D8FED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E942D8FB10>]}
+
+
+============================== 11:11:29.016552 | 5c5758a8-6a71-48df-ba9a-6e488cff558b ==============================
+[0m11:11:29.016552 [info ] [MainThread]: Running with dbt=1.11.0-rc2
+[0m11:11:29.018896 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'log_format': 'default', 'no_print': 'None', 'cache_selected_only': 'False', 'invocation_command': 'dbt init transformaciones', 'warn_error': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'logs', 'use_experimental_parser': 'False', 'version_check': 'True', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\User\\.dbt', 'use_colors': 'True', 'printer_width': '80', 'write_json': 'True'}
+[0m11:11:29.369713 [debug] [MainThread]: Starter project path: C:\Users\User\AppData\Local\Programs\Python\Python313\Lib\site-packages\dbt\include\starter_project
+[0m11:11:29.564584 [info ] [MainThread]: 
+Your new dbt project "transformaciones" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:11:29.567868 [info ] [MainThread]: Setting up your profile.
+[0m11:12:00.828520 [debug] [MainThread]: Command `dbt init` succeeded at 11:12:00.828206 after 32.21 seconds
+[0m11:12:00.829297 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E942D97A80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E942748050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E942E2E8B0>]}
+[0m11:12:00.829917 [debug] [MainThread]: Flushing usage events
+[0m11:12:02.632717 [debug] [MainThread]: An error was encountered while trying to flush usage events
